@@ -4,7 +4,7 @@
 
 Fraudulent transactions are a major challenge for e-commerce platforms and financial institutions. They can cause direct financial losses and harm customer trust, while overly aggressive detection systems can disrupt legitimate transactions.
 
-This project addresses these challenges for **Adey Innovations Inc.**, a leading fintech company, by developing robust machine learning models to detect fraud in **e-commerce transactions** and **bank credit card transactions**.
+This project addresses these challenges by developing robust machine learning models to detect fraud in **e-commerce transactions** and **bank credit card transactions**.
 
 **Objectives:**
 
@@ -19,7 +19,7 @@ By combining data analysis, feature engineering, advanced modeling, and explaina
 
 ## Tasks & Workflow
 
-### ** Data Analysis & Preprocessing**
+### Data Analysis & Preprocessing
 
 - Cleaned datasets: removed duplicates, corrected data types.
 - Converted IP addresses to integer format for geolocation mapping.
@@ -30,7 +30,7 @@ By combining data analysis, feature engineering, advanced modeling, and explaina
 - Encoded categorical features and normalized numeric features.
 - Handled class imbalance using **SMOTE** on training sets.
 
-### ** Model Building & Training**
+### Model Building & Training
 
 - Performed stratified train-test split.
 - Baseline model: **Logistic Regression**, evaluated using:
@@ -41,7 +41,7 @@ By combining data analysis, feature engineering, advanced modeling, and explaina
 - Applied **5-fold stratified cross-validation** for reliable performance estimation.
 - Selected **XGBoost** as the final model for both datasets based on metrics.
 
-### ** Model Explainability**
+### Model Explainability
 
 - Extracted **feature importance** from XGBoost.
 - Computed **SHAP values** for global and local interpretation.
@@ -50,19 +50,6 @@ By combining data analysis, feature engineering, advanced modeling, and explaina
   - **SHAP force plots** for representative true positive (TP), false positive (FP), and false negative (FN) predictions
 - Identified **top 5 features driving fraud predictions**.
 - Provided actionable business recommendations based on SHAP insights.
-
----
-
-## Key Findings & Business Insights
-
-1. Fraud is often associated with **short time since signup**, high purchase amounts from new devices, and certain high-risk countries.
-2. SHAP analysis highlighted both expected and counterintuitive drivers, offering deeper insight into fraud patterns.
-3. **Business Recommendations:**
-   - Verify transactions within X hours of signup.
-   - Flag high-value transactions from new devices for additional checks.
-   - Monitor transactions from countries with high fraud prevalence.
-
----
 
 ## Dependencies
 
